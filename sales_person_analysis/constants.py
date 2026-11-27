@@ -24,6 +24,8 @@ STATUS_ALL = "All"
 DOCUMENT_STATUSES = (STATUS_PENDING, STATUS_PAID, STATUS_ALL)
 DEFAULT_PAGE_SIZE = 20
 MAX_EXPORT_ROWS = 10000
+# Excel/Windows fail when the download name is the whole report (MAX_PATH).
+MAX_EXPORT_FILENAME = 80
 VISIBLE_CHIP_COUNT = 8
 
 # MariaDB DAYOFWEEK: 1=Sunday, 2=Monday, ..., 7=Saturday.
